@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>game_rock_sizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="7244ff4b95fbce00f953018163201f82-scissors-semi-flat.png">
+</head>
+<body>
+    <P class="result-le">Rock Paper Scissors</P>
+    <button onclick="
+       user_choice = 'rock';
+       mach_choice();
+    " class="button-move">
+        <img src="rock-emoji.png" class="mov-icon">
+    </button>
+    <button onclick="
+       user_choice = 'paper';
+       mach_choice();
+    " class="button-move">
+        <img src="paper-emoji.png" class="mov-icon">
+    </button>
+    <button onclick="
+       user_choice = 'scissors';
+       mach_choice();
+    " class="button-move">
+        <img src="scissors-emoji.png" class="mov-icon">
+    </button>
+
+    <p class="p1-result result-le"></p>
+    <p class="p2-moves"></p>
+    <p class="p3-score"></p>
+
+    <button onclick="
+        score = {
+            wins : 0,
+            losses : 0,
+            ties : 0
+        };
+        localStorage.removeItem('score');
+        updatesc();
+    " class="b1">
+        Reset score
+    </button>
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
